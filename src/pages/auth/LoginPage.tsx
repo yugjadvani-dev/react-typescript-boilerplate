@@ -71,7 +71,7 @@ const LoginPage = () => {
 
       <div className="flex items-center justify-between">
         <label className="flex items-center gap-2 text-sm text-secondary-600 cursor-pointer">
-          <input type="checkbox" className="rounded" {...register('rememberMe')} />
+          <input type="checkbox" className="rounded-sm" {...register('rememberMe')} />
           Remember me
         </label>
         <Link to="#" className="text-sm text-primary-600 hover:text-primary-700 font-medium">

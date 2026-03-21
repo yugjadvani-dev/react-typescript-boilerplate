@@ -60,7 +60,7 @@ const SettingsPage = () => {
           </div>
           <button
             onClick={() => dispatch(toggleDarkMode())}
-            className={`relative inline-flex h-6 w-11 items-center rounded-full transition-colors focus:outline-none ${
+            className={`relative inline-flex h-6 w-11 items-center rounded-full transition-colors focus:outline-hidden ${
               isDarkMode ? 'bg-primary-600' : 'bg-secondary-300'
             }`}
           >
@@ -88,7 +88,7 @@ const SettingsPage = () => {
                 <p className="text-xs text-secondary-500">{item.description}</p>
               </div>
             </div>
-            <input type="checkbox" defaultChecked className="rounded" />
+            <input type="checkbox" defaultChecked className="rounded-sm" />
           </div>
         ))}
       </Card>
